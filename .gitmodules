@@ -1,0 +1,6 @@
+[submodule "twiller-frontend"]
+	path = twiller-frontend
+	url = https://github.com/Rishi-Sharma1/twiller-frontend
+[submodule "twiller-backend"]
+	path = twiller-backend
+	url = https://github.com/Rishi-Sharma1/twiller-backend
